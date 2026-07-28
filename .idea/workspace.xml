@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8f59849a-b6fe-41d7-8a42-3c20ee16d4df" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/app/(tabs)/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/(tabs)/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/_layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/reset-project.js" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/reset-project.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000003674003" />
+      <entry key="MS500" value="1.0205602269535783" />
+      <entry key="S2" value="1.3786665990306783" />
+      <entry key="S5" value="1.6789476997134152" />
+      <entry key="S10" value="1.8523485538664968" />
+      <entry key="S30" value="2.244113478274927" />
+      <entry key="S60" value="2.5337926195911837" />
+      <entry key="M2" value="3.007898004082052" />
+      <entry key="M5" value="5.199571462830592" />
+      <entry key="M10" value="9.608091604507571" />
+      <entry key="M15" value="13.750000541001453" />
+      <entry key="M30" value="21.931479910885642" />
+      <entry key="H1" value="28.87171578403391" />
+      <entry key="H2" value="33.45284252392501" />
+      <entry key="H4" value="36.09307796279169" />
+      <entry key="D1" value="38.49581398275745" />
+      <entry key="W1" value="38.92747481829515" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="6.238254140793828E-151" />
+      <entry key="S2" value="2.8103846575210314E-38" />
+      <entry key="S5" value="9.539086853838418E-16" />
+      <entry key="S10" value="3.0918425249451566E-8" />
+      <entry key="S30" value="0.003458357674446007" />
+      <entry key="S60" value="0.07392580361316067" />
+      <entry key="M2" value="0.3705533090035707" />
+      <entry key="M5" value="1.036804525378705" />
+      <entry key="M10" value="1.653257670791937" />
+      <entry key="M15" value="2.0695412282595695" />
+      <entry key="M30" value="2.7622697466810595" />
+      <entry key="H1" value="3.28779273586068" />
+      <entry key="H2" value="3.616345893701505" />
+      <entry key="H4" value="3.800672970354689" />
+      <entry key="D1" value="3.965680637996962" />
+      <entry key="W1" value="3.9950695696098646" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.13773813948457633" />
+      <entry key="MS500" value="0.6726836043363469" />
+      <entry key="S2" value="0.9085810786374511" />
+      <entry key="S5" value="1.0591734097491787" />
+      <entry key="S10" value="1.3209047248953603" />
+      <entry key="S30" value="1.9810718341276152" />
+      <entry key="S60" value="2.4567597242895607" />
+      <entry key="M2" value="3.2929377022438207" />
+      <entry key="M5" value="6.194917458079986" />
+      <entry key="M10" value="11.235595707225091" />
+      <entry key="M15" value="15.799211746060303" />
+      <entry key="M30" value="24.68041698355228" />
+      <entry key="H1" value="32.15148964926569" />
+      <entry key="H2" value="37.064731883280764" />
+      <entry key="H4" value="39.89139379015799" />
+      <entry key="D1" value="42.461082216296454" />
+      <entry key="W1" value="42.92248497132612" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3GTzzjXMiYnqMVcGqC1FjWYo54C" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="start" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="start" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.start" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.8665.259" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8f59849a-b6fe-41d7-8a42-3c20ee16d4df" name="Changes" comment="" />
+      <created>1784010611397</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1784010611397</updated>
+      <workItem from="1784010613129" duration="1162000" />
+      <workItem from="1784013789564" duration="15384000" />
+      <workItem from="1784185480323" duration="2846000" />
+      <workItem from="1784279244900" duration="1065000" />
+      <workItem from="1784609709594" duration="599000" />
+      <workItem from="1784688137723" duration="608000" />
+      <workItem from="1784874292725" duration="5097000" />
+      <workItem from="1785206477338" duration="3341000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
