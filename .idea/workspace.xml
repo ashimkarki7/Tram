@@ -4,38 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8f59849a-b6fe-41d7-8a42-3c20ee16d4df" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/app/(app)/_layout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/(auth)/_layout.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/app/(auth)/login.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Shared/Theme/Color.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/features/auth/api/auth.api.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/features/auth/hooks/useLogin.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/features/auth/index.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/features/auth/schemas/login.schema.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/features/auth/styles/index.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/features/auth/types/auth.types.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/providers/AppProviders.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/providers/AuthProvider.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/services/api/client.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/services/storage/secure-storage.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app.json" beforeDir="false" afterPath="$PROJECT_DIR$/app.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/(tabs)/_layout.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/(tabs)/explore.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/(tabs)/index.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/_layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pnpm-lock.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pnpm-lock.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
-    </list>
+    <list default="true" id="8f59849a-b6fe-41d7-8a42-3c20ee16d4df" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
-  </component>
-  <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="64" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -196,6 +169,7 @@
       <workItem from="1786884019952" duration="486000" />
       <workItem from="1786932543205" duration="1923000" />
       <workItem from="1786956683396" duration="604000" />
+      <workItem from="1786980414575" duration="705000" />
     </task>
     <servers />
   </component>
