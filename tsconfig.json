@@ -5,7 +5,13 @@
     "paths": {
       "@/*": [
         "./*"
-      ]
+      ],
+      "@features/*": ["./src/features/*"],
+      "@services/*": ["./src/services/*"],
+      "@theme/*": ["./src/Shared/Theme/*"],
+      "@inlineStyled/*": ["./src/features/*/styles/index.ts"],
+      "@feature-schema/*": ["./src/features/*/schemas/*"],
+      "@featureHooks": ["./src/features/hooks.ts"]
     }
   },
   "include": [

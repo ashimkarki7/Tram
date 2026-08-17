@@ -7,7 +7,7 @@ import {  StyleSheet, View } from 'react-native'
 // import { ThemedView } from '@/components/themed-view';
 // import { Link } from 'expo-router';
 
-export default function z() {
+export default function HomeScreen() {
   return (<View style={{ flex: 1 }}>
     <Text>open up</Text>
     </View>
