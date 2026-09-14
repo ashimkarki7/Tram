@@ -5,6 +5,9 @@ type InternalAxiosRequestConfig,
 
 import { secureStorage } from '@/src/services/storage/secure-storage';
 
+
+
+
 export const apiClient = axios.create({
 baseURL: process.env.EXPO_PUBLIC_API_URL,
 timeout: 15_000,

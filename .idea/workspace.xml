@@ -4,7 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8f59849a-b6fe-41d7-8a42-3c20ee16d4df" name="Changes" comment="" />
+    <list default="true" id="8f59849a-b6fe-41d7-8a42-3c20ee16d4df" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/services/storage/secure-storage.native.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/services/storage/secure-storage.web.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app.json" beforeDir="false" afterPath="$PROJECT_DIR$/app.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/haptic-tab.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/haptic-tab.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pnpm-lock.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pnpm-lock.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/api/client.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/services/api/client.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/services/storage/secure-storage.ts" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
